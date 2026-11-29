@@ -15,22 +15,6 @@ export const closedPeriods = [
       badge: "bg-amber-500/90",
     },
   },
-  {
-    name: "Oppussing",
-    start: "2026-09-08",
-    end: "2026-09-09",
-    icon: "🛠️",
-    message:
-      "Kjødes Frisørsalong holder stengt tirsdag 8. og onsdag 9. september på grunn av oppussing.",
-    greeting: "Vi åpner igjen torsdag 10. september.",
-    theme: {
-      notice: "border-stone-400 bg-stone-500/15",
-      heading: "text-stone-300",
-      card: "bg-stone-500/10 border-stone-400",
-      time: "text-stone-300",
-      badge: "bg-stone-600/90",
-    },
-  },
 
   {
     name: "Juleferie",
@@ -61,6 +45,23 @@ export const closedPeriods = [
       card: "bg-yellow-500/10 border-yellow-400",
       time: "text-yellow-300",
       badge: "bg-yellow-500/90",
+    },
+  },
+
+  {
+    name: "Oppussing",
+    start: "2026-09-08",
+    end: "2026-09-09",
+    icon: "🛠️",
+    message:
+      "Kjødes Frisørsalong holder stengt tirsdag 8. og onsdag 9. september på grunn av oppussing.",
+    greeting: "Vi åpner igjen torsdag 10. september.",
+    theme: {
+      notice: "border-stone-400 bg-stone-500/15",
+      heading: "text-stone-300",
+      card: "bg-stone-500/10 border-stone-400",
+      time: "text-stone-300",
+      badge: "bg-stone-600/90",
     },
   },
 ];
