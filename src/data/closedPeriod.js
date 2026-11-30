@@ -34,8 +34,8 @@ export const closedPeriods = [
 
   {
     name: "Påskeferie",
-    start: "2027-03-29",
-    end: "2027-04-05",
+    start: "2027-03-25",
+    end: "2027-03-29",
     icon: "🐣",
     message: "Kjødes Frisørsalong holder stengt i påsken.",
     greeting: "Vi ønsker alle våre kunder en riktig god påske!",
