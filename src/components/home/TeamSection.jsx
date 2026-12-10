@@ -47,7 +47,7 @@ export default function TeamSection() {
                     transition-transform duration-300
                     hover:scale-105
                   "
-              />
+                />
               </figure>
 
               <h3 className="text-xl font-semibold mt-4">{stylist.name}</h3>
