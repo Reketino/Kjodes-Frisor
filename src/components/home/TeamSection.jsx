@@ -43,11 +43,11 @@ export default function TeamSection() {
                   height={1500}
                   sizes="(max-width: 768px) 100vw, 384px"
                   className="
-                                w-full h-full object-cover
-                                transition-transform duration-300
-                                hover:scale-105
-                                "
-                />
+                    w-full h-full object-cover
+                    transition-transform duration-300
+                    hover:scale-105
+                  "
+              />
               </figure>
 
               <h3 className="text-xl font-semibold mt-4">{stylist.name}</h3>
