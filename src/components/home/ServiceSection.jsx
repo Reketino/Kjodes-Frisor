@@ -83,14 +83,14 @@ export default function ServicesSection() {
           href="tel:70254680"
           className="
             flex items-center justify-center font-semibold   
-          rounded-full gap-2 px-6 py-4
+            rounded-full gap-2 px-6 py-4
            bg-white/10 text-shadow-gray-400
-           transition-all 
-           hover:-translate-y-1 
+            transition-all 
+            hover:-translate-y-1 
            hover:bg-stone-900 
-           hover:scale-105 
-           active:scale-90 
-           w-64
+            hover:scale-105 
+            active:scale-90 
+            w-64
            "
         >
           <FaPhoneSquareAlt size={25} />
