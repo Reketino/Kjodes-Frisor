@@ -10,10 +10,10 @@ export default function Footer() {
     <footer className="bg-stone-900 border-t border-stone-700">
       <section
         className="
-      flex flex-col items-center 
-      md:flex-row md:justify-between 
-      px-6 gap-6 py-4
-      "
+          flex flex-col items-center 
+          md:flex-row md:justify-between 
+          px-6 gap-6 py-4
+        "
       >
         <section className="flex items-center gap-3">
           <Link href="/">

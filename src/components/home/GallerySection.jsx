@@ -41,14 +41,14 @@ export default function GallerySection() {
                 width={600}
                 height={400}
                 className="
-                        rounded-2xl 
-                        object-cover 
-                        h-64 w-full 
-                        transition-all 
-                        duration-300
-                        group-hover:scale-101 
-                        group-hover:shadow-2xl
-                        "
+                  rounded-2xl 
+                  object-cover 
+                  h-64 w-full 
+                  transition-all 
+                  duration-300
+                  group-hover:scale-101 
+                  group-hover:shadow-2xl
+                "
               />
             </figure>
           </li>

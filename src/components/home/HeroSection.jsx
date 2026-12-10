@@ -35,15 +35,15 @@ export default function HeroSection() {
           <Link
             href="/booking"
             className="
-              inline-flex items-center justify-center gap-2
-               bg-white/20  text-shadow-gray-400 
-            px-5 py-2 rounded-full font-semibold
-            transition-all 
-            hover:-translate-y-1
-             hover:bg-stone-900
-            hover:scale-105 
-            active:scale-90 min-w-50
-          "
+                inline-flex items-center justify-center gap-2
+              bg-white/20  text-shadow-gray-400 
+                px-5 py-2 rounded-full font-semibold
+                transition-all 
+                hover:-translate-y-1
+              hover:bg-stone-900
+                hover:scale-105 
+                active:scale-90 min-w-50
+            "
           >
             <FaScissors size={36} aria-hidden="true" />
             <span className="text-2xl"> Bestill time</span>
@@ -52,15 +52,15 @@ export default function HeroSection() {
           <a
             href="tel:70254680"
             className="
-            inline-flex items-center justify-center gap-2
-             bg-white/20 text-shadow-gray-400 
-        px-5 py-2 rounded-full font-semibold  
-        transition-all
-       hover:-translate-y-1
-          hover:bg-stone-900 
-          hover:scale-105 
-          active:scale-90 min-w-50
-          "
+                inline-flex items-center justify-center gap-2
+              bg-white/20 text-shadow-gray-400 
+                px-5 py-2 rounded-full font-semibold  
+                transition-all
+                hover:-translate-y-1
+              hover:bg-stone-900 
+                hover:scale-105 
+                active:scale-90 min-w-50
+            "
           >
             <FaPhoneSquareAlt size={36} aria-hidden="true" />
             <span className="text-2xl"> 70 25 46 80</span>
