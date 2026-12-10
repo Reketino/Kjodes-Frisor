@@ -50,14 +50,14 @@ export default function LocationSection() {
         >
           <figure
             className="
-                   w-full h-80 md:h-96 
-                   overflow-hidden rounded-2xl 
-                   shadow-lg
-                   transition-all
-                   duration-300
-                   hover:-translate-y-1
-                   hover:shadow-xl
-                   "
+              w-full h-80 md:h-96 
+              overflow-hidden rounded-2xl 
+              shadow-lg
+              transition-all
+              duration-300
+              hover:-translate-y-1
+              hover:shadow-xl
+            "
           >
             <iframe
               title="Kart over Kjødes Frisørsalong"
