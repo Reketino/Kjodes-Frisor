@@ -22,19 +22,19 @@ export default function LocationSection() {
               target="_blank"
               rel="noopener noreferrer"
               className="
-               inline-flex items-center gap-3 
-               px-6 py-3
-               rounded-full
+                inline-flex items-center gap-3 
+                px-6 py-3
+                rounded-full
                bg-white/40
-               backdrop-blur-sm
-               shadow-md
-               not-italic 
-              transition-all
-              hover:-translate-y-1
+                backdrop-blur-sm
+                shadow-md
+                not-italic 
+                transition-all
+                hover:-translate-y-1
               hover:bg-white/60
-              hover:shadow-lg
-              hover:text-neutral-800
-                "
+                hover:shadow-lg
+                hover:text-neutral-800
+              "
             >
               <FaMapPin size={24} className="text-red-500" />
               <span className="text-xl font-semibold text-neutral-800">
